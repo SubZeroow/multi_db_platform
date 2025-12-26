@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic
+cassandra-driver
+redis
+asyncpg
+sqlalchemy
+psycopg2-binary
+pymongo
+python-dotenv

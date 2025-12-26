@@ -1,0 +1,64 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# VSCode settings
+.vscode/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# Python virtual environments
+venv/
+env/
+multi_db_env/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Shell scripts (optional if you don't want to commit)
+run.sh
+
+# Pytest/cache
+.pytest_cache/
+
+# IDE/editor specific
+*.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Compiled C extensions (if any)
+*.so
+
+# Database files (if used locally)
+*.sqlite3
+*.db
+*.db-journal
+
+# MongoDB dump files
+dump/
+*.bson
+*.json
+*.archive
+
+# Redis dump files
+dump.rdb
+appendonly.aof
+
+# Scylla/Cassandra local files
+*.db
+*.log
+*.sst
+*.json
+*.cql
+
+# Backup files
+*.bak
+*.backup
+*.sql
